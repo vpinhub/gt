@@ -5,7 +5,7 @@
   },
   "current_season": {
     "number": 4,
-    "week": 5
+    "week": 6
   },
   "season_standings": {
     "ed20910": {
@@ -113,16 +113,27 @@
     }
   ],
   "current": {
-    "course": "Jack Rabbit Junction",
+    "course": "Cumberland",
     "game": "Golden Tee Unplugged 2019",
     "game_year": "2019",
     "season": 4,
-    "season_week": 5,
-    "start": "2026-11-27T17:05:16",
-    "end": "2026-12-04T16:00:00",
-    "deadline_text": "Friday, December 4th @ 12:00 PM ET"
+    "season_week": 6,
+    "start": "2026-12-04T17:05:18",
+    "end": "2026-12-11T16:00:00",
+    "deadline_text": "Friday, December 11th @ 12:00 PM ET"
   },
   "history": [
+    {
+      "week_start": "2026-11-27",
+      "course": "Jack Rabbit Junction",
+      "game": "Golden Tee Unplugged 2019",
+      "season": 4,
+      "season_week": 5,
+      "start": "2026-11-27T17:05:16",
+      "end": "2026-12-04T16:00:00",
+      "results": [],
+      "winner": null
+    },
     {
       "week_start": "2026-11-20",
       "course": "Sandy Reef",
@@ -945,6 +956,7 @@
     "Teal Gardens",
     "Juniper Falls",
     "Sandy Reef",
-    "Jack Rabbit Junction"
+    "Jack Rabbit Junction",
+    "Cumberland"
   ]
 }
