@@ -4,31 +4,10 @@
     "weeks_per_season": 6
   },
   "current_season": {
-    "number": 4,
-    "week": 6
+    "number": 5,
+    "week": 1
   },
-  "season_standings": {
-    "ed20910": {
-      "wins": 4,
-      "top3": 4,
-      "played": 4
-    },
-    "vpfiends": {
-      "wins": 0,
-      "top3": 4,
-      "played": 4
-    },
-    "Dreaddazzman": {
-      "wins": 0,
-      "top3": 1,
-      "played": 1
-    },
-    "Paladin242": {
-      "wins": 0,
-      "top3": 3,
-      "played": 3
-    }
-  },
+  "season_standings": {},
   "seasons": [
     {
       "number": 1,
@@ -110,19 +89,57 @@
           "played": 1
         }
       }
+    },
+    {
+      "number": 4,
+      "weeks": 6,
+      "champion": "ed20910",
+      "standings": {
+        "ed20910": {
+          "wins": 4,
+          "top3": 4,
+          "played": 4
+        },
+        "vpfiends": {
+          "wins": 0,
+          "top3": 4,
+          "played": 4
+        },
+        "Dreaddazzman": {
+          "wins": 0,
+          "top3": 1,
+          "played": 1
+        },
+        "Paladin242": {
+          "wins": 0,
+          "top3": 3,
+          "played": 3
+        }
+      }
     }
   ],
   "current": {
-    "course": "Cumberland",
+    "course": "Bear Lodge",
     "game": "Golden Tee Unplugged 2019",
     "game_year": "2019",
-    "season": 4,
-    "season_week": 6,
-    "start": "2026-12-04T17:05:18",
-    "end": "2026-12-11T16:00:00",
-    "deadline_text": "Friday, December 11th @ 12:00 PM ET"
+    "season": 5,
+    "season_week": 1,
+    "start": "2026-12-11T17:05:17",
+    "end": "2026-12-18T16:00:00",
+    "deadline_text": "Friday, December 18th @ 12:00 PM ET"
   },
   "history": [
+    {
+      "week_start": "2026-12-04",
+      "course": "Cumberland",
+      "game": "Golden Tee Unplugged 2019",
+      "season": 4,
+      "season_week": 6,
+      "start": "2026-12-04T17:05:18",
+      "end": "2026-12-11T16:00:00",
+      "results": [],
+      "winner": null
+    },
     {
       "week_start": "2026-11-27",
       "course": "Jack Rabbit Junction",
@@ -957,6 +974,7 @@
     "Juniper Falls",
     "Sandy Reef",
     "Jack Rabbit Junction",
-    "Cumberland"
+    "Cumberland",
+    "Bear Lodge"
   ]
 }
