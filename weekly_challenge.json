@@ -5,9 +5,15 @@
   },
   "current_season": {
     "number": 5,
-    "week": 1
+    "week": 2
   },
-  "season_standings": {},
+  "season_standings": {
+    "Paladin242": {
+      "wins": 1,
+      "top3": 1,
+      "played": 1
+    }
+  },
   "seasons": [
     {
       "number": 1,
@@ -119,16 +125,35 @@
     }
   ],
   "current": {
-    "course": "Bear Lodge",
+    "course": "Summit Lakes",
     "game": "Golden Tee Unplugged 2019",
     "game_year": "2019",
     "season": 5,
-    "season_week": 1,
-    "start": "2026-12-11T17:05:17",
+    "season_week": 2,
+    "start": "2026-12-17T18:09:16",
     "end": "2026-12-18T16:00:00",
     "deadline_text": "Friday, December 18th @ 12:00 PM ET"
   },
   "history": [
+    {
+      "week_start": "2026-12-11",
+      "course": "Bear Lodge",
+      "game": "Golden Tee Unplugged 2019",
+      "season": 5,
+      "season_week": 1,
+      "start": "2026-12-11T17:05:17",
+      "end": "2026-12-18T16:00:00",
+      "results": [
+        {
+          "rank": 1,
+          "player": "Paladin242",
+          "score_vs_par": "E",
+          "total_score": "72",
+          "date": "Dec 17"
+        }
+      ],
+      "winner": "Paladin242"
+    },
     {
       "week_start": "2026-12-04",
       "course": "Cumberland",
@@ -939,9 +964,9 @@
       "played": 21
     },
     "Paladin242": {
-      "wins": 0,
-      "top3": 19,
-      "played": 20
+      "wins": 1,
+      "top3": 20,
+      "played": 21
     },
     "Dreaddazzman": {
       "wins": 0,
@@ -975,6 +1000,7 @@
     "Sandy Reef",
     "Jack Rabbit Junction",
     "Cumberland",
-    "Bear Lodge"
+    "Bear Lodge",
+    "Summit Lakes"
   ]
 }
