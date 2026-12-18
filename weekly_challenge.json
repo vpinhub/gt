@@ -5,7 +5,7 @@
   },
   "current_season": {
     "number": 5,
-    "week": 2
+    "week": 3
   },
   "season_standings": {
     "Paladin242": {
@@ -125,16 +125,27 @@
     }
   ],
   "current": {
-    "course": "Summit Lakes",
+    "course": "Pine Meadow",
     "game": "Golden Tee Unplugged 2019",
     "game_year": "2019",
     "season": 5,
-    "season_week": 2,
-    "start": "2026-12-17T18:09:16",
-    "end": "2026-12-18T16:00:00",
-    "deadline_text": "Friday, December 18th @ 12:00 PM ET"
+    "season_week": 3,
+    "start": "2026-12-18T17:05:19",
+    "end": "2026-12-25T16:00:00",
+    "deadline_text": "Friday, December 25th @ 12:00 PM ET"
   },
   "history": [
+    {
+      "week_start": "2026-12-17",
+      "course": "Summit Lakes",
+      "game": "Golden Tee Unplugged 2019",
+      "season": 5,
+      "season_week": 2,
+      "start": "2026-12-17T18:09:16",
+      "end": "2026-12-18T16:00:00",
+      "results": [],
+      "winner": null
+    },
     {
       "week_start": "2026-12-11",
       "course": "Bear Lodge",
@@ -1001,6 +1012,7 @@
     "Jack Rabbit Junction",
     "Cumberland",
     "Bear Lodge",
-    "Summit Lakes"
+    "Summit Lakes",
+    "Pine Meadow"
   ]
 }
