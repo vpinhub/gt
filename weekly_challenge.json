@@ -5,7 +5,7 @@
   },
   "current_season": {
     "number": 5,
-    "week": 4
+    "week": 5
   },
   "season_standings": {
     "Paladin242": {
@@ -125,16 +125,27 @@
     }
   ],
   "current": {
-    "course": "Grizzly Flats",
+    "course": "Mystic Hills",
     "game": "Golden Tee Unplugged 2019",
     "game_year": "2019",
     "season": 5,
-    "season_week": 4,
-    "start": "2026-12-25T17:05:21",
-    "end": "2027-01-01T16:00:00",
-    "deadline_text": "Friday, January 1st @ 12:00 PM ET"
+    "season_week": 5,
+    "start": "2027-01-01T17:05:16",
+    "end": "2027-01-08T16:00:00",
+    "deadline_text": "Friday, January 8th @ 12:00 PM ET"
   },
   "history": [
+    {
+      "week_start": "2026-12-25",
+      "course": "Grizzly Flats",
+      "game": "Golden Tee Unplugged 2019",
+      "season": 5,
+      "season_week": 4,
+      "start": "2026-12-25T17:05:21",
+      "end": "2027-01-01T16:00:00",
+      "results": [],
+      "winner": null
+    },
     {
       "week_start": "2026-12-18",
       "course": "Pine Meadow",
@@ -1025,6 +1036,7 @@
     "Bear Lodge",
     "Summit Lakes",
     "Pine Meadow",
-    "Grizzly Flats"
+    "Grizzly Flats",
+    "Mystic Hills"
   ]
 }
